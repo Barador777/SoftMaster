@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" version="2.16">
+	<Configuration uuid="a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d">
+		<Properties>
+			<Name>КонтрольДебиторскойЗадолженности</Name>
+			<Synonym>
+				<item>
+					<lang>ru</lang>
+					<content>Контроль дебиторской задолженности и сверка взаиморасчётов</content>
+				</item>
+			</Synonym>
+			<Version>1.2.0</Version>
+			<Vendor>ООО «Софт Мастер»</Vendor>
+		</Properties>
+	</Configuration>
+</MetaDataObject>
