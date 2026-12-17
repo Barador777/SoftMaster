@@ -11,6 +11,18 @@
 			</Synonym>
 			<Version>1.2.0</Version>
 			<Vendor>ООО «Софт Мастер»</Vendor>
+			<BriefInformation>
+				<item>
+					<lang>ru</lang>
+					<content>Расширение для автоматического контроля просроченной дебиторской задолженности, проверки кредитных лимитов и пакетной выгрузки актов сверки в PDF.</content>
+				</item>
+			</BriefInformation>
 		</Properties>
+		<ChildObjects>
+			<CommonModule>КонтрольВзаиморасчётовСервер</CommonModule>
+			<EventSubscription>КонтрольЛимитаПриПроведении</EventSubscription>
+			<Report>РеестрДебиторскойЗадолженности</Report>
+			<DataProcessor>ПакетнаяВыгрузкаАктовСверки</DataProcessor>
+		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
